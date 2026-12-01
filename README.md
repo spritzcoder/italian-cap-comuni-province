@@ -504,6 +504,11 @@ review updates and publish through the usual release process.
 
 ## 📝 Changelog
 
+v1.2.0 - Lightweight CAP entry
+
+- Add `italian-cap-comuni-province/cap` with `hasCAP` for browser postal-code checks
+- Preserve the existing root API
+
 v1.1.4 - Package and data maintenance improvements
 
 - Reduce package size with generated tabular datasets while preserving the public API
